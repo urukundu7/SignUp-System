@@ -1,0 +1,50 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+.container{
+    height: 100vh;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://images.pexels.com/photos/33109/fall-autumn-red-season.jpg);
+    background-size:cover;
+    background-position: center;
+    background-repeat:no-repeat;
+    position:relative;
+}
+.registerform{
+    background-color:rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0px 10px rgba(0,0,0,0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+}
+input{
+    width: 100%;
+    border: 1px solid#ccc;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+button{
+    background-color:darkorchid;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    margin-left: 44px;
+    margin-top: 6px;
+}
+button:hover{
+    background-color: #348f50;
+    transition-duration: 200ms;
+}
